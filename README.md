@@ -33,6 +33,7 @@ A calm, minimal, **local-first Android SMS app** built with **Kotlin & Jetpack C
 
 | Date | Project | Update |
 | --- | --- | --- |
+| 2026-12-24 | [A Message](https://github.com/aramijo/A-Message) | Built **v4.0.0** — Complete modern UI overhaul: crisp Dark Cherry 3-dot adaptive icon, borderless 24dp tonal cards, curated avatars, OLED Charcoal dark mode, tinted icon badges | 2026-12-24 | [A Message](https://github.com/aramijo/A-Message) | Built **v3.1.0** Settings bottom sheets |
 | 2026-12-24 | [A Message](https://github.com/aramijo/A-Message) | Built **v3.1.0** — One UI-style collapsing header, cutout-safe edge-to-edge insets, transparent 3-dot logo, Light/Dark system bar contrast fix, localized creator bio, OTP Copy Code notification action, and SIM badges |
 | 2026-12-24 | [A Message](https://github.com/aramijo/A-Message) | Built **v2.0.0** — SMS-only minimal redesign with `Shitty ones`, Whitelist Only mode, blocked keyword/prefix manager, Attention Score, stickers & scheduled SMS |
 | 2026-12-24 | [A Message](https://github.com/aramijo/A-Message) | Built **v1.0.0** — Initial native Android architecture, Room + SQLCipher, Default SMS role, 4-language support |
